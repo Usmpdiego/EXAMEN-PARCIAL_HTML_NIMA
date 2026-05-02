@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Academia NIMA USMP - Catálogo de Cursos</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Academia NIMA USMP - Catálogo de Cursos</h1>
+      <p>Encuentra el curso ideal para ti</p>
+    </header>
+
+    <!--  BUSCADOR -->
+    <section class="filtros">
+      <input
+        type="text"
+        id="buscador"
+        placeholder="Buscar curso por nombre..."
+      />
+
+      <div class="categorias">
+        <button data-categoria="Todos" class="active">Todos</button>
+        <button data-categoria="Programación">Programación</button>
+        <button data-categoria="Diseño">Diseño</button>
+        <button data-categoria="Data">Data</button>
+        <button data-categoria="Ofimática">Ofimática</button>
+        <button data-categoria="Marketing">Marketing</button>
+      </div>
+    </section>
+
+    <!--  CATÁLOGO -->
+    <main id="catalogo" class="catalogo">
+      <!-- JS renderiza aquí -->
+    </main>
+
+    <!--  MODAL DETALLE -->
+    <div id="modal" class="modal hidden">
+      <div class="modal-content">
+        <span id="cerrarModal">&times;</span>
+        <div id="detalleCurso"></div>
+      </div>
+    </div>
+
+    <!--  llenarformulari -->
+    <section class="formulario">
+      <h2>Consulta por un curso</h2>
+
+      <form id="formConsulta">
+        <input type="text" id="nombre" placeholder="Nombre" />
+        <input type="email" id="correo" placeholder="Correo" />
+        <input type="text" id="curso" placeholder="Curso de interés" />
+        <textarea id="mensaje" placeholder="Mensaje"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+
+      <p id="mensajeExito" class="hidden"></p>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>
